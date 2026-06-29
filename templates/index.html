@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitVision AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <div class="logo">
+
+            🤖 DigitVision AI
+
+        </div>
+
+        <ul>
+
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Model</a></li>
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <h1>Handwritten Digit Recognition</h1>
+
+        <p>
+
+            Draw any digit from <strong>0–9</strong> and let our
+            Convolutional Neural Network recognize it instantly.
+
+        </p>
+
+    </section>
+
+    <!-- Dashboard -->
+
+    <section class="dashboard">
+
+        <!-- LEFT CARD -->
+
+        <div class="left-card">
+
+            <h2>✍ Draw a Digit</h2>
+
+            <canvas id="canvas" width="280" height="280"></canvas>
+
+            <div class="buttons">
+
+                <button id="predictBtn">
+
+                    Predict
+
+                </button>
+
+                <button id="clearBtn">
+
+                    Clear
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT CARD -->
+
+        <div class="right-card">
+
+            <h2>Prediction</h2>
+
+            <div class="digit">
+
+                ?
+
+            </div>
+
+            <div class="confidence-box">
+
+                <h3>Confidence</h3>
+
+                <div class="progress">
+
+                    <div class="progress-fill"></div>
+
+                </div>
+
+                <p id="confidenceText">
+
+                    0%
+
+                </p>
+
+                <span id="statusBadge">
+
+                    Waiting...
+
+                </span>
+
+            </div>
+
+            <div class="history">
+
+                <h3>📜 Prediction History</h3>
+
+                <ul id="historyList">
+
+                </ul>
+
+            </div>
+
+            <div class="model-info">
+
+                <h3>🤖 Model Information</h3>
+
+                <p><strong>Model</strong> : CNN</p>
+
+                <p><strong>Framework</strong> : TensorFlow</p>
+
+                <p><strong>Dataset</strong> : MNIST</p>
+
+                <p><strong>Accuracy</strong> : 99%+</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>DigitVision AI</h3>
+
+        <p>
+
+            Developed by <strong>ASMI</strong>
+
+        </p>
+
+        <p>
+
+            Flask • TensorFlow • Deep Learning
+
+        </p>
+
+        <p>
+
+            © 2026 All Rights Reserved
+
+        </p>
+
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

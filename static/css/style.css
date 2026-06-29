@@ -1,0 +1,264 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+    color:#fff;
+    min-height:100vh;
+}
+
+/* ---------------- NAVBAR ---------------- */
+
+nav{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#60a5fa;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#60a5fa;
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero{
+    text-align:center;
+    padding:60px 20px 40px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#cbd5e1;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* ---------------- DASHBOARD ---------------- */
+
+.dashboard{
+    width:90%;
+    max-width:1300px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+}
+
+/* ---------------- CARDS ---------------- */
+
+.left-card,
+.right-card{
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+/* ---------------- CANVAS ---------------- */
+
+canvas{
+    width:100%;
+    max-width:350px;
+    height:350px;
+    display:block;
+    margin:25px auto;
+    background:white;
+    border-radius:15px;
+    cursor:crosshair;
+}
+
+/* ---------------- BUTTONS ---------------- */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+}
+
+button{
+    padding:14px 35px;
+    border:none;
+    border-radius:12px;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#predictBtn{
+    background:#3b82f6;
+    color:white;
+}
+
+#predictBtn:hover{
+    background:#2563eb;
+    transform:translateY(-3px);
+}
+
+#clearBtn{
+    background:#ef4444;
+    color:white;
+}
+
+#clearBtn:hover{
+    background:#dc2626;
+    transform:translateY(-3px);
+}
+
+/* ---------------- PREDICTION ---------------- */
+
+.digit{
+    text-align:center;
+    font-size:90px;
+    font-weight:700;
+    color:#60a5fa;
+    margin:25px 0;
+}
+
+/* ---------------- CONFIDENCE ---------------- */
+
+.confidence-box{
+    margin-top:20px;
+}
+
+.progress{
+    width:100%;
+    height:16px;
+    background:#374151;
+    border-radius:20px;
+    overflow:hidden;
+    margin:15px 0;
+}
+
+.progress-fill{
+    width:0%;
+    height:100%;
+    background:linear-gradient(90deg,#38bdf8,#3b82f6);
+    transition:width .5s ease;
+}
+
+#confidenceText{
+    text-align:center;
+    font-size:18px;
+    font-weight:600;
+}
+
+#statusBadge{
+    display:block;
+    margin:15px auto;
+    width:max-content;
+    padding:8px 18px;
+    background:#334155;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/* ---------------- HISTORY ---------------- */
+
+.history{
+    margin-top:35px;
+}
+
+.history h3{
+    margin-bottom:15px;
+}
+
+#historyList{
+    list-style:none;
+}
+
+#historyList li{
+    background:#1e293b;
+    margin:10px 0;
+    padding:12px;
+    border-radius:10px;
+}
+
+/* ---------------- MODEL INFO ---------------- */
+
+.model-info{
+    margin-top:35px;
+}
+
+.model-info h3{
+    margin-bottom:15px;
+}
+
+.model-info p{
+    margin:10px 0;
+    color:#cbd5e1;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer{
+    text-align:center;
+    padding:40px 20px;
+    margin-top:50px;
+    color:#94a3b8;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media(max-width:900px){
+
+    .dashboard{
+        grid-template-columns:1fr;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:36px;
+    }
+
+    canvas{
+        height:300px;
+    }
+
+}
